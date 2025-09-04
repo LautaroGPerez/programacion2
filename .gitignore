@@ -1,0 +1,96 @@
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code workspace settings
+.vscode/
+
+# NuGet packages
+*.nupkg
+# The packages folder can be ignored if you use PackageReference
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+
+# .NET Core project files
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# StyleCop
+StyleCopReport.xml
+
+# Files built by Visual Studio
+*.dbmdl
+*.bak
+*.log
+*.dmp
+
+# Resharper
+*.DotSettings.user
+
+# Rider
+.idea/
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Others
+*.vspscc
+*.vssscc
+*.tmp
+*.pidb
+*.svclog
+*.pdb
+
+# Visual Studio folder
+.vs/
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Publish output
+publish/
+*.publish.xml
+
+# Auto-generated files
+Generated_Code/
+
+# Entity Framework
+Migrations/
+
+# Local secrets
+secrets.json
+
+# Ignore environment files
+.env
+.env.*
+
+# Ignore compiled DLLs
+*.dll
+
+# Ignore compiled EXEs
+*.exe
+
+# Ignore compiled libraries
+*.lib
+
+# Ignore compiled logs
+*.log
+
+# Ignore node_modules if using Node.js tooling
+node_modules/
